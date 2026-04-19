@@ -1,0 +1,30 @@
+/*! FullCalendar v6.1.8 | (c) 2024 Adam Shaw | MIT */
+.fc { direction: ltr; text-align: left; }
+.fc .fc-scrollgrid, .fc .fc-scrollgrid-section { border-collapse: separate; border-spacing: 0; }
+.fc .fc-scrollgrid { width: 100%; border: 1px solid #ddd; border-radius: 8px; background: #fff; }
+.fc .fc-scrollgrid-section { background: #f8f9fa; }
+.fc .fc-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.fc .fc-toolbar-title { font-size: 1rem; font-weight: 600; color: #1976d2; }
+.fc .fc-button { background: #1976d2; color: #fff; border: none; border-radius: 4px; padding: 2px 8px; font-size: 0.85rem; margin: 0 2px; cursor: pointer; }
+.fc .fc-button:hover, .fc .fc-button:focus { background: #1565c0; }
+.fc .fc-daygrid-day { min-height: 24px; }
+.fc .fc-daygrid-day-number { font-size: 0.85rem; color: #1976d2; font-weight: 500; }
+.fc .fc-day-today { background: #e3f2fd !important; }
+.fc .fc-daygrid-event { background: #1976d2; color: #fff; border-radius: 4px; font-size: 0.8rem; padding: 1px 4px; margin-bottom: 2px; }
+.fc .fc-daygrid-event-dot { background: #1976d2; }
+.fc .fc-col-header-cell { font-size: 0.8rem; color: #1976d2; font-weight: 600; background: #e3f2fd; border-bottom: 1px solid #bbdefb; }
+.fc .fc-scrollgrid-sync-inner { padding: 2px 0; }
+.fc .fc-day-disabled { background: #f5f5f5; color: #bbb; }
+.fc .fc-highlight { background: #bbdefb; }
+.fc .fc-bg-event { background: #bbdefb; opacity: 0.5; }
+.fc .fc-event-selected { box-shadow: 0 0 0 2px #1976d2; }
+.fc .fc-popover { background: #fff; border: 1px solid #1976d2; border-radius: 8px; box-shadow: 0 2px 8px rgba(25,118,210,0.08); }
+.fc .fc-popover-header { background: #1976d2; color: #fff; border-bottom: 1px solid #bbdefb; border-radius: 8px 8px 0 0; font-size: 0.9rem; }
+.fc .fc-popover-body { padding: 8px; font-size: 0.85rem; }
+.fc .fc-list { background: #fff; border-radius: 8px; }
+.fc .fc-list-event { border-left: 4px solid #1976d2; margin-bottom: 2px; }
+.fc .fc-list-event-dot { background: #1976d2; }
+.fc .fc-list-event-title { color: #1976d2; font-weight: 500; }
+.fc .fc-list-event-time { color: #555; font-size: 0.8rem; }
+.fc .fc-list-event-graphic { margin-right: 6px; }
+.fc .fc-list-empty { color: #bbb; font-size: 0.85rem; text-align: center; padding: 8px; }
